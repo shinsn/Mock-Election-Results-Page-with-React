@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1730826820678" clover="3.2.0">
+  <project timestamp="1730826820678" name="All files">
+    <metrics statements="34" coveredstatements="34" conditionals="11" coveredconditionals="11" methods="2" coveredmethods="2" elements="47" coveredelements="47" complexity="0" loc="34" ncloc="34" packages="1" files="1" classes="1"/>
+    <file name="votes.lib.ts" path="C:\Users\shinn\OneDrive\Documents\SAU\F24\Web Programming\Week 9\LAB\election\src\lib\votes.lib.ts">
+      <metrics statements="34" coveredstatements="34" conditionals="11" coveredconditionals="11" methods="2" coveredmethods="2"/>
+      <line num="36" count="1" type="cond" truecount="1" falsecount="0"/>
+      <line num="37" count="4" type="stmt"/>
+      <line num="38" count="4" type="cond" truecount="1" falsecount="0"/>
+      <line num="39" count="18" type="cond" truecount="1" falsecount="0"/>
+      <line num="40" count="18" type="cond" truecount="1" falsecount="0"/>
+      <line num="41" count="8" type="stmt"/>
+      <line num="42" count="18" type="cond" truecount="1" falsecount="0"/>
+      <line num="43" count="10" type="stmt"/>
+      <line num="44" count="10" type="stmt"/>
+      <line num="45" count="18" type="stmt"/>
+      <line num="46" count="4" type="stmt"/>
+      <line num="47" count="4" type="stmt"/>
+      <line num="48" count="4" type="stmt"/>
+      <line num="49" count="4" type="stmt"/>
+      <line num="50" count="4" type="stmt"/>
+      <line num="82" count="1" type="cond" truecount="1" falsecount="0"/>
+      <line num="83" count="3" type="cond" truecount="1" falsecount="0"/>
+      <line num="84" count="1" type="stmt"/>
+      <line num="85" count="1" type="cond" truecount="1" falsecount="0"/>
+      <line num="86" count="2" type="stmt"/>
+      <line num="87" count="2" type="stmt"/>
+      <line num="88" count="2" type="stmt"/>
+      <line num="89" count="3" type="cond" truecount="1" falsecount="0"/>
+      <line num="90" count="5" type="cond" truecount="1" falsecount="0"/>
+      <line num="91" count="1" type="stmt"/>
+      <line num="92" count="1" type="stmt"/>
+      <line num="93" count="1" type="stmt"/>
+      <line num="94" count="5" type="cond" truecount="1" falsecount="0"/>
+      <line num="95" count="2" type="stmt"/>
+      <line num="96" count="2" type="stmt"/>
+      <line num="97" count="2" type="stmt"/>
+      <line num="98" count="2" type="stmt"/>
+      <line num="99" count="2" type="stmt"/>
+      <line num="100" count="2" type="stmt"/>
+    </file>
+  </project>
+</coverage>

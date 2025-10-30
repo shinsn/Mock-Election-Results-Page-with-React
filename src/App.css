@@ -1,0 +1,59 @@
+.links {
+    text-decoration: none;
+    border: 1px solid white;
+    border-radius: 2px;
+    background-color: #242424;
+    color: white;
+    font-size: 13px;
+    padding: 0 4px 0 4px;
+    list-style: none;
+    cursor: default;
+}
+
+.links:hover {
+    background-color: #686464;
+}
+
+.tableTitle {
+    font-size: 12px;
+    border: 1px solid white;
+    padding: 10px 0;
+}
+
+.tableData {
+    font-size: 12px;
+    border: 1px solid white;
+    padding: 10px 0 10px 10px;
+    text-align: left;
+}
+
+#dateTime {
+    text-align: center;
+    padding: 0;
+    width: 170px;
+
+}
+
+input {
+    background-color: #2b3036;
+    border: 1px solid #979ca1;
+    color: #979ca1;
+    border-radius: 4px;
+    font-size: 11px;
+    text-align: center;
+    padding-left: 10px;
+    width: 145px;
+    
+}
+
+input:hover {
+    border: 1px solid #bdc1c6;
+}
+
+.closeButton {
+    background: #3b3f40;
+}
+
+.closeButton:hover {
+    background: #575c5d;
+}
